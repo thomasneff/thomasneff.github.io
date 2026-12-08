@@ -3,3 +3,7 @@
 .mako-window{font-family:system-ui,sans-serif;font-size:16px;line-height:1.7;text-shadow:none;-webkit-font-smoothing:antialiased}
 @media(min-width:641px){.sidebar{max-height:calc(100dvh - 48px);overflow-y:auto;scrollbar-width:thin;padding:3px;margin:-3px}}
 @media(max-width:640px){.menu a{font-size:23px;white-space:nowrap}.nav-index{font-size:8px;margin-right:6px}}
+
+/* Selected portrait 05: preserve its full framing and original colors. */
+.portrait{height:330px;object-fit:contain;object-position:center;background:#fff;filter:none}
+@media(max-width:640px){.portrait{height:100%;object-fit:contain;object-position:center}}
